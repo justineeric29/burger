@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>tatin's borger</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h2>Tatin's Borger</h2>
+        <h3>Ordering System</h3>
+
+        <label for="product">Choose Product:</label>
+
+    <div class="container">
+        <h2>Tatin's Borger</h2>
+        <h3>Ordering System</h3>
+
+        <select id="product">
+            <option value="50">Burger - ₱50</option>
+            <option value="30">Fries - ₱30</option>
+            <option value="25">Soft Drink - ₱25</option>
+        </select>
+
+        <label for="quantity">Quantity:</label>
+        <input type="number" id="quantity" min="1" value="1">
+
+        <button onclick="order()">Place Order</button>
+
+        <p id="result"></p>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
